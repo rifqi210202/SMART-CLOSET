@@ -1,0 +1,6 @@
+{
+  "name": "Smart Closet 3D Studio",
+  "description": "Studio 3D interaktif Smart Closet lengkap dengan sensor otomatis, bidet, pemanas dudukan, pengering hangat, remote dinding, kontrol suara real-time, dan ekspor format GLB.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
